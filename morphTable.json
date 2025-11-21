@@ -1,0 +1,14 @@
+[
+  {
+    "name": "FixBrew",
+    "regex": ["command not found: brew"],
+    "cost": 10,
+    "apply": "suggest 'brew install ...'"
+  },
+  {
+    "name": "FixGit",
+    "regex": ["fatal: could not resolve 'origin/main'"],
+    "cost": 10,
+    "apply": "suggest 'git remote -v' or 'git fetch'"
+  }
+]
